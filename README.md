@@ -12,8 +12,8 @@
 | **`handouts/`** | เอกสารประกอบการสอน บทที่ 2 (`Ch02-Metrology...docx`) | อ่านทบทวน |
 | **`slides/`** | สไลด์บรรยายประกอบการสอน (`Week02-Slides...pptx`) | อ่านประกอบคาบ |
 | **`guides/`** | คู่มือติดตั้ง **ESP-IDF `v5.4`** (`eim`) และ Bring-up ESP32-C6 (Windows / macOS) | ทำตามก่อนเริ่ม Lab 01 |
-| **`labsheet/`** | **ใบงานปฏิบัติการที่ 1 (`Lab01-...md`)** | **แก้ไขเติมคำตอบลงในไฟล์นี้โดยตรง** |
-| **`firmware/`** | โปรเจกต์เริ่มต้น `lab01_hello_banner` (ESP-IDF + `lab_banner.h` พิมพ์ใบปะหน้า) | แก้ `STUDENT_ID` / `STUDENT_NAME` แล้ว Build & Flash |
+| **`labsheet/`** | **ใบงานปฏิบัติการที่ 1 (`Lab01-...md`) และใบงานย่อย (`Lab01B-...md`)** | **แก้ไขเติมคำตอบลงในไฟล์นี้โดยตรง** |
+| **`firmware/`** | โปรเจกต์เริ่มต้น `lab01_hello_banner` และ `lab01b_rgb_led` (ESP-IDF + `lab_banner.h`) | แก้ `STUDENT_ID` / `STUDENT_NAME` แล้ว Build & Flash |
 | **`assets/`** | การ์ดกิจกรรมเกมดีดปากกา (Pen-Flick Metrology Cards A4 PDF) | เอกสารกิจกรรมในห้อง |
 | **`images/`** | โฟลเดอร์เก็บภาพหลักฐานของนักศึกษา (เช่น `67030000-lab01-banner.png`) | แนบภาพแคปหน้าจอ Serial Monitor |
 
