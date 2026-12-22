@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" width="680" height="310">
+  <defs>
+    <style>
+      .title { font-family: 'Sarabun', 'TH Sarabun New', sans-serif; font-size: 16px; font-weight: 700; fill: #0f172a; }
+      .lbl { font-family: 'Sarabun', 'TH Sarabun New', sans-serif; font-size: 13px; fill: #1e293b; }
+      .lbl-bold { font-family: 'Sarabun', 'TH Sarabun New', sans-serif; font-size: 13.5px; font-weight: 700; fill: #0f172a; }
+      .sub-txt { font-size: 9.5px; }
+      .note { font-family: 'Sarabun', 'TH Sarabun New', sans-serif; font-size: 12px; fill: #475569; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="678" height="308" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="340" y="28" text-anchor="middle" class="title">วงจรแบ่งแรงดัน (Voltage Divider) และการวัดจุด TP1 ด้วย DMM</text>
+
+  <!-- ESP32-C6 5V / GND Source Box -->
+  <rect x="30" y="65" width="130" height="190" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+  <text x="95" y="90" text-anchor="middle" class="lbl-bold">ESP32-C6</text>
+  <text x="95" y="108" text-anchor="middle" class="note">(ใช้เป็นแหล่งจ่ายไฟ)</text>
+
+  <!-- 5V pin -->
+  <circle cx="160" cy="128" r="5" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/>
+  <text x="148" y="133" text-anchor="end" class="lbl-bold" fill="#b91c1c">5V</text>
+
+  <!-- GND pin -->
+  <circle cx="160" cy="230" r="5" fill="#0f172a" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="148" y="235" text-anchor="end" class="lbl-bold">GND</text>
+
+  <!-- Top wire 5V -> R1 -> TP1 -->
+  <line x1="165" y1="128" x2="215" y2="128" stroke="#dc2626" stroke-width="2.2"/>
+  <text x="190" y="106" text-anchor="middle" class="lbl-bold" fill="#b91c1c">V<tspan dy="3" class="sub-txt">in</tspan><tspan dy="-3"> ≈ 5 V</tspan></text>
+
+  <!-- R1 (horizontal zig-zag / box) -->
+  <rect x="215" y="114" width="76" height="28" rx="4" fill="#fefce8" stroke="#b45309" stroke-width="2"/>
+  <text x="253" y="133" text-anchor="middle" class="lbl-bold" fill="#92400e">R<tspan dy="3" class="sub-txt">1</tspan></text>
+  <text x="253" y="104" text-anchor="middle" class="note">22 kΩ (Part A)</text>
+
+  <!-- Wire R1 -> TP1 node -->
+  <line x1="291" y1="128" x2="355" y2="128" stroke="#0f172a" stroke-width="2.2"/>
+  <circle cx="355" cy="128" r="5" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.5"/>
+  <text x="355" y="108" text-anchor="middle" class="lbl-bold" fill="#1d4ed8">TP1</text>
+
+  <!-- R2 (vertical) -->
+  <line x1="355" y1="133" x2="355" y2="148" stroke="#0f172a" stroke-width="2.2"/>
+  <rect x="336" y="148" width="38" height="60" rx="4" fill="#fefce8" stroke="#b45309" stroke-width="2"/>
+  <text x="355" y="183" text-anchor="middle" class="lbl-bold" fill="#92400e">R<tspan dy="3" class="sub-txt">2</tspan></text>
+  <text x="326" y="182" text-anchor="end" class="note">33 kΩ</text>
+  <line x1="355" y1="208" x2="355" y2="230" stroke="#0f172a" stroke-width="2.2"/>
+
+  <!-- Bottom GND rail -->
+  <line x1="165" y1="230" x2="505" y2="230" stroke="#0f172a" stroke-width="2.2"/>
+  <circle cx="355" cy="230" r="4" fill="#0f172a"/>
+
+  <!-- Ground symbol under R2 -->
+  <line x1="355" y1="230" x2="355" y2="250" stroke="#0f172a" stroke-width="2"/>
+  <line x1="340" y1="250" x2="370" y2="250" stroke="#0f172a" stroke-width="2.4"/>
+  <line x1="345" y1="256" x2="365" y2="256" stroke="#0f172a" stroke-width="2"/>
+  <line x1="350" y1="262" x2="360" y2="262" stroke="#0f172a" stroke-width="1.8"/>
+
+  <!-- DMM Connection -->
+  <line x1="360" y1="128" x2="505" y2="128" stroke="#2563eb" stroke-width="2" stroke-dasharray="6,3"/>
+  <rect x="465" y="142" width="175" height="72" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="552" y="166" text-anchor="middle" class="lbl-bold" fill="#1e3a8a">DMM (UT890D+)</text>
+  <text x="552" y="185" text-anchor="middle" class="note" fill="#1e40af">ย่าน VDC (6V)</text>
+  <text x="552" y="203" text-anchor="middle" class="note" fill="#1e40af">สายแดง VΩHz · สายดำ COM</text>
+
+  <line x1="505" y1="128" x2="505" y2="142" stroke="#dc2626" stroke-width="2"/>
+  <text x="515" y="138" class="lbl-bold" fill="#dc2626">+</text>
+  <line x1="505" y1="214" x2="505" y2="230" stroke="#0f172a" stroke-width="2"/>
+  <text x="515" y="226" class="lbl-bold">−</text>
+
+  <text x="340" y="292" text-anchor="middle" class="note">⚠️ ห้ามต่อ TP1 เข้าขา GPIO ของ ESP32-C6 จนกว่าจะผ่าน Safety Gate ใน Part C</text>
+</svg>
